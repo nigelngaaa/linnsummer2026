@@ -305,9 +305,16 @@ body.modal-open{overflow:hidden}
   .cfg{padding-left:.6rem;padding-right:.6rem}
   .cfg .head2,.cfg .cfg-actions{padding:0 .65rem}
 }
+
+/* promotion-ended banner */
+.endbar{position:fixed;inset:0 0 auto 0;z-index:30;background:var(--copper);color:#fff;text-align:center;font:600 .82rem/1.4 var(--sans);letter-spacing:.02em;padding:.6rem var(--pad)}
+html.has-endbar .bar{top:var(--endbar-h,2.4rem)}
+html.has-endbar .deck{padding-top:var(--endbar-h,2.4rem);box-sizing:border-box}
 </style>
 </head>
 <body>
+<div class="endbar" id="endBar" role="status">This Promotion is now ended, please contact your local Linn dealer for further help.</div>
+<script>(function(){var b=document.getElementById("endBar"),h=document.documentElement;h.classList.add("has-endbar");function f(){h.style.setProperty("--endbar-h",b.offsetHeight+"px")}f();addEventListener("resize",f)})()</script>
 
 <header class="bar" id="bar">
   <div class="logos">
